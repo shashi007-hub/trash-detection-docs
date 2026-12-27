@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Drone-based smart waste monitoring</title><desc id="d">Aerial illustration of a drone following waypoints over a campus and marking litter.</desc><defs></defs><rect width="1280" height="360" rx="14" fill="#17263a"/><clipPath id="r"><path d="M640 0H1266a14 14 0 0 1 14 14V346a14 14 0 0 1-14 14H560Z"/></clipPath><g clip-path="url(#r)"><rect x="540" width="740" height="360" fill="#6f8f5a"/><path d="M540 250L1280 130V190L540 312Z" fill="#c9b08a"/><path d="M900 0H956L1010 360H950Z" fill="#c9b08a"/><rect x="1050" y="30" width="180" height="78" rx="4" fill="#b5553a"/><path d="M1050 69H1230" stroke="#8f3f2a" stroke-width="3"/><rect x="690" y="28" width="160" height="104" fill="#3f7fa8" stroke="#e8eef2" stroke-width="3"/><path d="M770 28V132" stroke="#e8eef2" stroke-width="3"/><circle cx="770" cy="80" r="18" fill="none" stroke="#e8eef2" stroke-width="3"/>
+<circle cx="1066" cy="316" r="12" fill="#4f7040"/>
+<circle cx="1045" cy="317" r="10" fill="#4f7040"/>
+<circle cx="733" cy="341" r="14" fill="#4f7040"/>
+<circle cx="1252" cy="281" r="13" fill="#4f7040"/>
+<circle cx="704" cy="337" r="19" fill="#4f7040"/>
+<circle cx="792" cy="342" r="13" fill="#4f7040"/>
+<circle cx="862" cy="335" r="14" fill="#4f7040"/>
+<circle cx="1089" cy="320" r="19" fill="#4f7040"/>
+<circle cx="767" cy="345" r="14" fill="#4f7040"/>
+<circle cx="1060" cy="226" r="14" fill="#4f7040"/>
+<circle cx="885" cy="348" r="13" fill="#4f7040"/>
+<circle cx="1091" cy="327" r="12" fill="#4f7040"/>
+<circle cx="802" cy="345" r="15" fill="#4f7040"/>
+<circle cx="1221" cy="273" r="19" fill="#4f7040"/>
+<circle cx="1124" cy="260" r="17" fill="#4f7040"/>
+<circle cx="1131" cy="236" r="15" fill="#4f7040"/>
+<circle cx="629" cy="338" r="16" fill="#4f7040"/>
+</g><path d="M690 215L860 170L985 250L1130 158L1225 225" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="9 8"/>
+<circle cx="690" cy="215" r="8" fill="#fff" stroke="#c8501e" stroke-width="4"/>
+<circle cx="860" cy="170" r="8" fill="#fff" stroke="#c8501e" stroke-width="4"/>
+<circle cx="1130" cy="158" r="8" fill="#fff" stroke="#c8501e" stroke-width="4"/>
+<circle cx="1225" cy="225" r="8" fill="#fff" stroke="#c8501e" stroke-width="4"/>
+<path d="M758 259l5 -11l10 3l-2 10z" fill="#f4f4ee"/><rect x="746" y="236" width="38" height="36" fill="none" stroke="#ffb14d" stroke-width="3"/>
+<path d="M1058 194l5 -11l10 3l-2 10z" fill="#f4f4ee"/><rect x="1046" y="171" width="38" height="36" fill="none" stroke="#ffb14d" stroke-width="3"/>
+<path d="M898 294l5 -11l10 3l-2 10z" fill="#f4f4ee"/><rect x="886" y="271" width="38" height="36" fill="none" stroke="#ffb14d" stroke-width="3"/>
+<g transform="translate(985 250) scale(0.8)" stroke="#fff" fill="none" stroke-width="5" stroke-linecap="round"><path d="M-46 -34L46 34M46 -34L-46 34"/><circle cx="-46" cy="-34" r="23" stroke-width="3"/><circle cx="-46" cy="-34" r="4" fill="#fff"/><circle cx="46" cy="-34" r="23" stroke-width="3"/><circle cx="46" cy="-34" r="4" fill="#fff"/><circle cx="-46" cy="34" r="23" stroke-width="3"/><circle cx="-46" cy="34" r="4" fill="#fff"/><circle cx="46" cy="34" r="23" stroke-width="3"/><circle cx="46" cy="34" r="4" fill="#fff"/><rect x="-19" y="-15" width="38" height="30" rx="8" fill="#fff"/><circle r="7" fill="#f0a35e" stroke="none"/></g>
+<text x="48" y="128" font-size="38" font-weight="700" fill="#fff" text-anchor="start" >Smart waste monitoring</text>
+<text x="48" y="174" font-size="38" font-weight="700" fill="#fff" text-anchor="start" >from the air</text>
+<text x="48" y="222" font-size="18" font-weight="400" fill="#c5d0dd" text-anchor="start" >Drone missions, YOLOv5 detection and</text>
+<text x="48" y="248" font-size="18" font-weight="400" fill="#c5d0dd" text-anchor="start" >automated ServiceNow incidents</text></svg>
